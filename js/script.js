@@ -179,4 +179,18 @@
   $("#close").addEventListener("click", () => dlg.close());
   $("#mnorm").addEventListener("click", () => dlg.close());
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+
+    // Tema claro / escuro: começa pelo do sistema; a escolha da pessoa fica guardada
+  const root = document.documentElement, themeBtn = $("#theme");
+  const isDark = () => root.dataset.theme
+    ? root.dataset.theme === "dark"
+    : matchMedia("(prefers-color-scheme: dark)").matches;
+  const syncLabel = () => themeBtn.setAttribute("aria-label", isDark() ? "Mudar para tema claro" : "Mudar para tema escuro");
+  syncLabel();
+  themeBtn.addEventListener("click", () => {
+    const next = isDark() ? "light" : "dark";
+    root.dataset.theme = next;
+    try { localStorage.setItem("nobre-tema", next); } catch (_) {}
+    syncLabel();
+  });
 }
