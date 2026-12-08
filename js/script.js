@@ -13,39 +13,61 @@
 
   // Artistas: c = especialidades, ig = [perfil, descrição]
   const team = [
-    { id: "carol", n: "Carol", r: "Tatuadora · tatuagem cosmética · formações", c: ["tat", "cos", "edu"],
+    {
+      id: "carol", n: "Carol", r: "Tatuadora · tatuagem cosmética · formações", c: ["tat", "cos", "edu"],
       s: "Fine line, black work, cobertura, restauração de tatuagens “estouradas”, sardas semipermanentes, micropigmentação de sobrancelhas e capilar.",
-      ig: [["carolnobrega.tattoo", "Tatuagem"], ["carolnobrega.freckles", "Sardas e micropigmentação"], ["carolnobrega.academy", "Formações e workshops"]] },
-    { id: "ana", n: "Ana", r: "Beauty", c: ["bea"],
+      ig: [["carolnobrega.tattoo", "Tatuagem"], ["carolnobrega.freckles", "Sardas e micropigmentação"], ["carolnobrega.academy", "Formações e workshops"]]
+    },
+    {
+      id: "ana", n: "Ana", r: "Beauty", c: ["bea"],
       s: "Design de sobrancelhas, extensão de pestanas, lash lifting, limpeza de pele.",
-      ig: [["anabeauty.byana", "Instagram"]] },
-    { id: "mari", n: "Mari", r: "Tatuadora", c: ["tat"],
+      ig: [["anabeauty.byana", "Instagram"]]
+    },
+    {
+      id: "mari", n: "Mari", r: "Tatuadora", c: ["tat"],
       s: "Fine line, pontilhismo, autoral e personalizada.",
-      ig: [["tattsbymariana", "Instagram"]] },
-    { id: "mariana", n: "Mariana", r: "Tatuadora", c: ["tat"],
+      ig: [["tattsbymariana", "Instagram"]]
+    },
+    {
+      id: "mariana", n: "Mariana", r: "Tatuadora", c: ["tat"],
       s: "Fine line, autoral e personalizada, realismo, black work, pontilhismo.",
-      ig: [["cainstills", "Instagram"]] },
-    { id: "tatiana", n: "Tatiana", r: "Tatuadora", c: ["tat"],
+      ig: [["cainstills", "Instagram"]]
+    },
+    {
+      id: "tatiana", n: "Tatiana", r: "Tatuadora", c: ["tat"],
       s: "Fine line, autoral e personalizada com tiragens de tarot.",
-      ig: [["tatink.lines", "Instagram"]] },
-    { id: "catalina", n: "Catalina", r: "Tatuadora", c: ["tat"],
+      ig: [["tatink.lines", "Instagram"]]
+    },
+    {
+      id: "catalina", n: "Catalina", r: "Tatuadora", c: ["tat"],
       s: "Fine line e autoral.",
-      ig: [["tenka.tattoo", "Instagram"]] },
-    { id: "marta", n: "Marta", r: "Tatuadora", c: ["tat"],
+      ig: [["tenka.tattoo", "Instagram"]]
+    },
+    {
+      id: "marta", n: "Marta", r: "Tatuadora", c: ["tat"],
       s: "Black work, dark blackwork, cybersigilism.",
-      ig: [["martac.tattoo", "Instagram"]] },
-    { id: "patricia", n: "Patrícia", r: "Tatuadora", c: ["tat"],
+      ig: [["martac.tattoo", "Instagram"]]
+    },
+    {
+      id: "patricia", n: "Patrícia", r: "Tatuadora", c: ["tat"],
       s: "Fine line, black work, autoral e personalizada.",
-      ig: [["uma.vieiraa", "Instagram"]] },
-    { id: "guilherme", n: "Guilherme", r: "Piercer · tatuagem cosmética", c: ["pie", "cos", "out"],
+      ig: [["uma.vieiraa", "Instagram"]]
+    },
+    {
+      id: "guilherme", n: "Guilherme", r: "Piercer · tatuagem cosmética", c: ["pie", "cos", "out"],
       s: "Piercing (titânio e ouro), tatuagem cosmética de sardas.",
-      ig: [["guibo.piercer", "Instagram"]] },
-    { id: "rita", n: "Rita", r: "Tatuadora", c: ["tat"],
+      ig: [["guibo.piercer", "Instagram"]]
+    },
+    {
+      id: "rita", n: "Rita", r: "Tatuadora", c: ["tat"],
       s: "Fine line.",
-      ig: [["tattoolifeline", "Instagram"]] },
-    { id: "adrii", n: "Adriana", r: "Tatuagem", c: ["tat"],
+      ig: [["tattoolifeline", "Instagram"]]
+    },
+    {
+      id: "adrii", n: "Adriana", r: "Tatuagem", c: ["tat"],
       s: "Fine line.",
-      ig: [["adrii.tattoo_", "Instagram"]] }
+      ig: [["adrii.tattoo_", "Instagram"]]
+    }
   ];
 
   // Serviços por categoria: [nome, ids dos artistas]. "studio" = contactar o estúdio
@@ -70,7 +92,7 @@
     ],
     bea: [
       ["Design de sobrancelhas", ["ana"]],
-      ["Laminação de sobrancelhas", ["studio"]],
+      ["Laminação de sobrancelhas", ["ana"]],
       ["Lash lift", ["ana"]],
       ["Extensão de pestanas", ["ana"]],
       ["Limpeza de pele", ["ana"]]
@@ -116,7 +138,7 @@
   };
 
   const who = ids => ids.map(id => id === "studio"
-    ? `<a class="pill" href="https://instagram.com/nobrestudiolx" target="_blank" rel="noopener">Contactar o estúdio</a>`
+    ? `<a class="pill" href="https://wa.me/message/5ZYIUQVEGIXOK1" target="_blank" rel="noopener">Contactar o estúdio</a>`
     : `<button class="pill" data-a="${id}">${byId[id].n}</button>`).join("");
 
   const renderAcc = () => {
