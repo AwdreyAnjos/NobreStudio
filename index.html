@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nobre Studio</title>
+  <meta name="claude:search"
+    content="Mockup de site para um estúdio de beauty e body art com vários artistas: tatuagem, tatuagem cosmética, beauty, piercing e formações. Mostra a equipa com filtros por especialidade e links para o Instagram de cada artista, serviços em acordeão, normas do estúdio e horário. Visual minimalista em branco, cinza, bege e preto, com blocos de cor no lugar das fotos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- caminho relativo (sem "/" no início): funciona ao abrir o ficheiro direto e num servidor -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <a class="logo" href="#top"><span class="mono">N</span>Nobre Studio</a>
+      <div class="links">
+        <a href="#nos">Nós</a>
+        <a href="#artistas">Artistas</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#normas">Normas</a>
+        <a href="#horario">Horário</a>
+      </div>
+      <a class="btn" href="#artistas">Marcar</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section class="band">
+      <div class="wrap hero">
+        <div class="pics">
+          <div class="ph"><img src="img/estudio.png" alt="Nobre Studio" style="width:100%;height:100%;object-fit:cover"></div>
+          <!-- <div class="ph"><span>Detalhe</span></div>
+          <div class="ph"><span>Trabalho</span></div> -->
+        </div>
+        <div class="txt">
+          <h1>Nobre Studio</h1>
+          <p class="sub">Beauty &amp; body art</p>
+          <p>Tatuagem, tatuagem cosmética, beauty, piercing, tooth gems e formações num só espaço. Atendimento apenas por marcação.</p>
+          <div class="cta">
+            <a class="btn beige" href="#artistas">Encontrar artista</a>
+            <a class="btn ghost" href="#servicos">Ver serviços</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band nos" id="nos">
+      <div class="wrap">
+        <div class="intro">
+          <div>
+            <h2>Nós</h2>
+            <p class="tag">Beauty &amp; body art</p>
+          </div>
+          <div>
+            <p>Atendimento apenas por marcação, entre em contacto direto com o artista que deseja, encontre todos por aqui:</p>
+            <p class="how">Envie mensagem diretamente para a artista que deseja, seja na DM do Instagram ou pelo link que estiver na bio do perfil de cada uma.</p>
+          </div>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Filtrar por especialidade"></div>
+        <div class="team" id="artistas"></div>
+      </div>
+    </section>
+
+    <section class="band svc" id="servicos">
+      <div class="wrap">
+        <h2>Todos os serviços</h2>
+        <div class="acc" id="acc"></div>
+      </div>
+    </section>
+
+    <section class="band normas" id="normas">
+      <div class="wrap grid">
+        <div>
+          <h2>Normas do estúdio</h2>
+          <p class="lead">Leia antes de marcar. Ao fazer a sua marcação está de acordo com estas normas.</p>
+        </div>
+        <div>
+          <div class="rule">
+            <h3>Sinal</h3>
+            <p>Para marcar um horário é necessário fazer um depósito ao profissional que vai prestar o serviço que
+              deseja. O sinal não é devolvido, mas pode ser usado em caso de necessidade de remarcação com antecedência.
+            </p>
+          </div>
+          <div class="rule">
+            <h3>Atrasos e remarcações</h3>
+            <p>Se houver atraso de mais de 15 min, remarcação em cima da hora, etc., o sinal terá de ser pago novamente.
+            </p>
+          </div>
+          <p class="agree">Ao fazer a sua marcação esteja ciente que está de acordo com as normas do estúdio.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band hours" id="horario">
+      <div class="wrap grid">
+        <div>
+          <h2>Horário</h2>
+          <p class="big"><small>Todos os dias</small>9h às 21h</p>
+          <p>Atendemos apenas por marcação, contacte o artista diretamente.</p>
+          <dl>
+            <dt>Morada</dt>
+            <dd>Avenida de Moscavide, 26, sala 10<br>Moscavide</dd>
+            <dt>Instagram</dt>
+            <dd><a href="https://instagram.com/nobrestudiolx" target="_blank" rel="noopener">@nobrestudiolx</a></dd>
+          </dl>
+          <div class="cta" style="margin-top:24px">
+            <a class="btn" href="#artistas">Contactar um artista</a>
+            <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+de+Moscavide+26+Moscavide" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          </div>
+        </div>
+        <!-- Mapa do Google: não precisa de chave de API -->
+        <div class="ph map">
+          <span class="pin"></span>
+          <span>Mapa</span>
+          <iframe title="Mapa: Avenida de Moscavide, 26"
+            src="https://www.google.com/maps?q=Avenida+de+Moscavide+26,+Moscavide&amp;z=17&amp;output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>© 2026 Nobre Studio · Beauty &amp; body art</span><span>Atendimento apenas por marcação</span></footer>
+
+  <dialog id="dlg">
+    <button class="x" aria-label="Fechar" id="close">×</button>
+    <div class="mhead">
+      <div class="ph" id="mph"></div>
+      <div>
+        <h3 id="mname"></h3>
+        <div class="note" id="mrole"></div>
+      </div>
+    </div>
+    <div class="mbody">
+      <div id="mlinks" style="display:grid;gap:8px"></div>
+      <p class="warn">Envie mensagem na DM do Instagram ou pelo link na bio do perfil. Para confirmar a marcação é
+        necessário pagar o sinal diretamente a este profissional. Consulte as <a href="#normas" id="mnorm">normas do
+        estúdio</a>.
+      </p>
+    </div>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
